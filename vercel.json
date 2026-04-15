@@ -1,0 +1,6 @@
+
+{
+  "rewrites": [
+    { "source": "/brands/:name", "destination": "/brands/:name/index.html" }
+  ]
+}

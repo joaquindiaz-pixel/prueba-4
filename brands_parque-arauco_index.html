@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pitch Deck - Parque Arauco</title>
+    <link rel="stylesheet" href="../../shared/css/base.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        .pin-section { height: 100vh; overflow: hidden; position: relative; }
+        .panel { position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0; display: flex; align-items: center; justify-content: center; padding: 10%; box-sizing: border-box;}
+    </style>
+</head>
+<body>
+    <div class="progress-container"><div class="progress-bar" id="progressBar"></div></div>
+
+    <section id="hero">
+        <h1 style="font-size: 5rem; margin: 0; line-height: 1;">CRECER <br><span style="color: var(--accent)">RENTABLE.</span></h1>
+        <p style="font-size: 1.5rem; opacity: 0.6;">Prioridad Estratégica Parque Arauco 2026</p>
+    </section>
+
+    <section id="kpis">
+        <div class="kpi-grid">
+            <div class="kpi-card">
+                <div class="kpi-number" data-target="25">+0%</div>
+                <p>Crecimiento Ventas</p>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-number" data-target="15">+0%</div>
+                <p>Nuevos Clientes</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="critical-questions" class="pin-section">
+        <div class="panel p1">
+            <div style="text-align: center">
+                <h2 style="font-size: 3rem;">Pregunta Crítica 1</h2>
+                <p style="font-size: 1.5rem;">¿Cómo capturar la data del viaje físico para personalizar la oferta digital?</p>
+            </div>
+        </div>
+        <div class="panel p2">
+            <div style="text-align: center">
+                <h2 style="font-size: 3rem;">Pregunta Crítica 2</h2>
+                <p style="font-size: 1.5rem;">¿Qué incentivos omnicanales reducen el churn en tiendas ancla?</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="insights">
+        <h2 style="color: var(--accent)">Insights Estratégicos</h2>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
+            <div>
+                <h3>Insight 1</h3>
+                <p>El cliente valora la gratificación instantánea del mall físico pero exige la comparación de precios digital.</p>
+            </div>
+            <div>
+                <h3>Insight 2</h3>
+                <p>La centralidad no es solo servicio, es anticipación mediante modelos de IA sobre flujo peatonal.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="chart">
+        <h2>Oportunidad de Mercado</h2>
+        <canvas id="strategyChart" style="max-height: 400px;"></canvas>
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
